@@ -2,7 +2,6 @@ import LegalFooter from "@/app/components/LegalFooter"
 
 const COMPANY = {
   name: "株式会社アウトインプラス",
-  representative: "高野 倫之",
   address: "東京都渋谷区道玄坂1丁目10-8 渋谷道玄坂東急ビル2F-C",
   phone: "03-6820-3675",
   email: "support@outin-plus.com",
@@ -15,7 +14,9 @@ export default function TokushohoPage() {
         <h1>特定商取引法に基づく表記</h1>
         <dl style={styles.list}>
           <Info label="販売事業者" value={COMPANY.name} />
-          <Info label="運営責任者" value={COMPANY.representative} />
+          <Info label="代表取締役" value="森みな子" />
+          <Info label="販売責任者" value="森みな子" />
+          <Info label="運営責任者" value="森みな子" />
           <Info label="所在地" value={COMPANY.address} />
           <Info label="電話番号" value={COMPANY.phone} />
           <Info label="メールアドレス" value={COMPANY.email} />
